@@ -10,6 +10,33 @@
       "id": "default",
       "version": "1.0.0",
       "tag": "v1.0.0",
+      "filename": "pocketlinux-opensuse-xfce-aarch64-v1.0.0.tar.gz",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-opensuse-xfce-aarch64-v1.0.0.tar.gz",
+      "sha256": "b2430112e8e7a772cf347b76f23324b6321fce6d91d2dd184b981ccf1770c6c3",
+      "size_bytes": 454776135,
+      "arch": "aarch64",
+      "distro": "opensuse",
+      "desktop": "xfce",
+      "notes": "Opensuse XFCE (automated build, 543 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-11-24T16:12:01Z",
+      "encrypted": {
+        "filename": "pocketlinux-opensuse-xfce-aarch64-v1.0.0.plbk",
+        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-opensuse-xfce-aarch64-v1.0.0.plbk",
+        "sha256": "4547b11a0739cda61a74f64551644e364b4886b5fbc427c2c6ea8631b2dd087a",
+        "size_bytes": 454790048
+      },
+      "ci": {
+        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/45433368333",
+        "packages": 543,
+        "recipes_commit": "f2093ad491f0b017bbb32cc807b71adcaabb89ad"
+      },
+      "staging": true
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
       "filename": "pocketlinux-alpine-phosh-aarch64-v1.0.0.tar.gz",
       "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-alpine-phosh-aarch64-v1.0.0.tar.gz",
       "sha256": "66ab9fec151f04bba704f6ec6f288e4c872fe701819336fb8cb76ef7da0eb8ec",
