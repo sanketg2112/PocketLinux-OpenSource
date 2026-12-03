@@ -1,11 +1,26 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-25T07:08:50Z",
+  "updated_at": "2026-12-03T18:29:23Z",
   "latest": "v1.0.0",
   "repo": "sanketg2112/PocketLinux-OpenSource",
   "manifest_url": "https://raw.githubusercontent.com/sanketg2112/PocketLinux-OpenSource/main/manifest.json",
   "hidden_distros": [],
   "images": [
+    {
+      "id": "default",
+      "version": "1.0.3",
+      "tag": "v1.0.3",
+      "filename": "pocketlinux-debian-xfce-aarch64-v1.0.3.plbk",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.3/pocketlinux-debian-xfce-aarch64-v1.0.3.plbk",
+      "sha256": "410dd9571187f08fae1e74ab176a3f920e75d8645c964b75147be2fea368e628",
+      "size_bytes": 549202018,
+      "arch": "aarch64",
+      "distro": "debian",
+      "desktop": "xfce",
+      "notes": "Debian XFCE (automated build, 506 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.3",
+      "created_at": "2026-12-03T18:29:23Z"
+    },
     {
       "id": "default",
       "version": "1.0.2",
