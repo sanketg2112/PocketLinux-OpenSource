@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-04T15:54:20Z",
+  "updated_at": "2026-12-03T18:29:23Z",
   "latest": "v1.0.0",
   "repo": "sanketg2112/PocketLinux-OpenSource",
   "manifest_url": "https://raw.githubusercontent.com/sanketg2112/PocketLinux-OpenSource/main/manifest.json",
@@ -10,26 +10,26 @@
       "id": "default",
       "version": "1.0.1",
       "tag": "v1.0.1",
-      "filename": "pocketlinux-opensuse-xfce-aarch64-v1.0.1.tar.gz",
-      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.1/pocketlinux-opensuse-xfce-aarch64-v1.0.1.tar.gz",
-      "sha256": "8175680153790e6a766438e602aa1350cdc0a3c8aca86a77f4bd72743066e722",
-      "size_bytes": 454777104,
+      "filename": "pocketlinux-void-xfce-aarch64-v1.0.1.tar.gz",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.1/pocketlinux-void-xfce-aarch64-v1.0.1.tar.gz",
+      "sha256": "9964b42184b60594e5db51c83ed723f4ead12da5fd154742bad0174e7efaf199",
+      "size_bytes": 616195551,
       "arch": "aarch64",
-      "distro": "opensuse",
+      "distro": "void",
       "desktop": "xfce",
-      "notes": "Opensuse XFCE (automated build, 543 packages)",
+      "notes": "Void XFCE (automated build, 470 packages)",
       "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.1",
-      "created_at": "2026-11-25T03:00:41Z",
+      "created_at": "2026-12-04T12:25:44Z",
       "encrypted": {
-        "filename": "pocketlinux-opensuse-xfce-aarch64-v1.0.1.plbk",
-        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.1/pocketlinux-opensuse-xfce-aarch64-v1.0.1.plbk",
-        "sha256": "769e42fd99403e38336345053c8585c95849edf38bb8c720682042e1501d0976",
-        "size_bytes": 454791017
+        "filename": "pocketlinux-void-xfce-aarch64-v1.0.1.plbk",
+        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.1/pocketlinux-void-xfce-aarch64-v1.0.1.plbk",
+        "sha256": "161c3a2388fb9025c5d6fd909b08421578b8073b75f2a1557b75e8d9f4614bc9",
+        "size_bytes": 616214392
       },
       "ci": {
-        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/45536338528",
-        "packages": 543,
-        "recipes_commit": "6d7ec8fb8130ceb7ae4ecd1dce4f5280d9c516fd"
+        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/47332937213",
+        "packages": 470,
+        "recipes_commit": "15ee94ac4756658ffd92941866f123688ae5139d"
       },
       "staging": true
     },
@@ -91,55 +91,16 @@
       "id": "default",
       "version": "1.0.3",
       "tag": "v1.0.3",
-      "filename": "pocketlinux-debian-xfce-aarch64-v1.0.3.tar.gz",
-      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.3/pocketlinux-debian-xfce-aarch64-v1.0.3.tar.gz",
-      "sha256": "6d675bd7ad0fbbcfbb2cd995a5cef2e5c943c67cecec1a67a8191c4c235e06c0",
-      "size_bytes": 549185225,
+      "filename": "pocketlinux-debian-xfce-aarch64-v1.0.3.plbk",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.3/pocketlinux-debian-xfce-aarch64-v1.0.3.plbk",
+      "sha256": "410dd9571187f08fae1e74ab176a3f920e75d8645c964b75147be2fea368e628",
+      "size_bytes": 549202018,
       "arch": "aarch64",
       "distro": "debian",
       "desktop": "xfce",
       "notes": "Debian XFCE (automated build, 506 packages)",
       "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.3",
-      "created_at": "2026-11-13T01:01:30Z",
-      "encrypted": {
-        "filename": "pocketlinux-debian-xfce-aarch64-v1.0.3.plbk",
-        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.3/pocketlinux-debian-xfce-aarch64-v1.0.3.plbk",
-        "sha256": "410dd9571187f08fae1e74ab176a3f920e75d8645c964b75147be2fea368e628",
-        "size_bytes": 549202018
-      },
-      "ci": {
-        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/43341022600",
-        "packages": 506,
-        "recipes_commit": "21e7684ea510c364b91c3cf7a6820a9aa2eb7842"
-      },
-      "staging": true
-    },
-    {
-      "id": "default",
-      "version": "1.0.1",
-      "tag": "v1.0.1",
-      "filename": "pocketlinux-void-xfce-aarch64-v1.0.1.tar.gz",
-      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.1/pocketlinux-void-xfce-aarch64-v1.0.1.tar.gz",
-      "sha256": "3289e5e6e69ce6d55cd29b196aa0187ae3f4aa1e14738b60d91240ef3645bdbc",
-      "size_bytes": 614108329,
-      "arch": "aarch64",
-      "distro": "void",
-      "desktop": "xfce",
-      "notes": "Void XFCE (automated build, 469 packages)",
-      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.1",
-      "created_at": "2026-11-13T01:03:32Z",
-      "encrypted": {
-        "filename": "pocketlinux-void-xfce-aarch64-v1.0.1.plbk",
-        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.1/pocketlinux-void-xfce-aarch64-v1.0.1.plbk",
-        "sha256": "3bdcffe2b865a80dbe69650d62b3b54a5174fead6d6272ce3272c0bb38f63c0f",
-        "size_bytes": 614127106
-      },
-      "ci": {
-        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/43341022600",
-        "packages": 469,
-        "recipes_commit": "21e7684ea510c364b91c3cf7a6820a9aa2eb7842"
-      },
-      "staging": true
+      "created_at": "2026-12-03T18:29:23Z"
     },
     {
       "id": "default",
@@ -155,6 +116,21 @@
       "notes": "Firefox and Default theme",
       "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.2",
       "created_at": "2026-08-02T17:46:18Z"
+    },
+    {
+      "id": "default",
+      "version": "1.0.1",
+      "tag": "v1.0.1",
+      "filename": "pocketlinux-opensuse-xfce-aarch64-v1.0.1.plbk",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.1/pocketlinux-opensuse-xfce-aarch64-v1.0.1.plbk",
+      "sha256": "769e42fd99403e38336345053c8585c95849edf38bb8c720682042e1501d0976",
+      "size_bytes": 454791017,
+      "arch": "aarch64",
+      "distro": "opensuse",
+      "desktop": "xfce",
+      "notes": "Opensuse XFCE (automated build, 543 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.1",
+      "created_at": "2026-11-25T07:08:50Z"
     },
     {
       "id": "default",
