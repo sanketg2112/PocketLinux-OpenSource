@@ -10,6 +10,60 @@
       "id": "default",
       "version": "1.0.0",
       "tag": "v1.0.0",
+      "filename": "pocketlinux-devuan-lxqt-aarch64-v1.0.0.tar.gz",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-devuan-lxqt-aarch64-v1.0.0.tar.gz",
+      "sha256": "e104ed2daff8f17116057ba778e7e475b4adc4a01398748d400ba7c58c2216de",
+      "size_bytes": 515820958,
+      "arch": "aarch64",
+      "distro": "devuan",
+      "desktop": "lxqt",
+      "notes": "Devuan LXQT (automated build, 581 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-12T18:05:15Z",
+      "encrypted": {
+        "filename": "pocketlinux-devuan-lxqt-aarch64-v1.0.0.plbk",
+        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-devuan-lxqt-aarch64-v1.0.0.plbk",
+        "sha256": "00195f79354ec6b8c63b184cf69fd34d15a8d09f6aece5a81216ab6f5fc40602",
+        "size_bytes": 515836727
+      },
+      "ci": {
+        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/49007206181",
+        "packages": 581,
+        "recipes_commit": "e28f74b2c9360f21e3189a27ef6a0a7035b0db67"
+      },
+      "staging": true
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "filename": "pocketlinux-trisquel-lxqt-aarch64-v1.0.0.tar.gz",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-trisquel-lxqt-aarch64-v1.0.0.tar.gz",
+      "sha256": "3be403c2b2e867ee5c30cf70bf1bd83696d40b6d325ae78fafa52cceea0b852c",
+      "size_bytes": 500710735,
+      "arch": "aarch64",
+      "distro": "trisquel",
+      "desktop": "lxqt",
+      "notes": "Trisquel LXQT (automated build, 505 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-12T18:17:07Z",
+      "encrypted": {
+        "filename": "pocketlinux-trisquel-lxqt-aarch64-v1.0.0.plbk",
+        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-trisquel-lxqt-aarch64-v1.0.0.plbk",
+        "sha256": "aee544136f3aec199942ba3a48df4f0c59cfa6b887d0ab9189443f339af3df5d",
+        "size_bytes": 500726056
+      },
+      "ci": {
+        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/49007206181",
+        "packages": 505,
+        "recipes_commit": "e28f74b2c9360f21e3189a27ef6a0a7035b0db67"
+      },
+      "staging": true
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
       "filename": "pocketlinux-devuan-mate-aarch64-v1.0.0.tar.gz",
       "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-devuan-mate-aarch64-v1.0.0.tar.gz",
       "sha256": "d098b7d8346f18dbee2b11d7c330151080fbad601158640b0f4c79f19eab7ff7",
