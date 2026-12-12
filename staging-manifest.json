@@ -10,6 +10,60 @@
       "id": "default",
       "version": "1.0.0",
       "tag": "v1.0.0",
+      "filename": "pocketlinux-devuan-kde-aarch64-v1.0.0.tar.gz",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-devuan-kde-aarch64-v1.0.0.tar.gz",
+      "sha256": "caa103425379c1a0bbe295086b0a385b8e85d457ebe036b6462793ff2e538809",
+      "size_bytes": 755188771,
+      "arch": "aarch64",
+      "distro": "devuan",
+      "desktop": "kde",
+      "notes": "Devuan KDE (automated build, 1027 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-12T18:07:45Z",
+      "encrypted": {
+        "filename": "pocketlinux-devuan-kde-aarch64-v1.0.0.plbk",
+        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-devuan-kde-aarch64-v1.0.0.plbk",
+        "sha256": "9762dd02d9a84669c5dbcc67ec10d892480e7fa78ab705a93ca1ccb6724bfe59",
+        "size_bytes": 755211868
+      },
+      "ci": {
+        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/49007213226",
+        "packages": 1027,
+        "recipes_commit": "e28f74b2c9360f21e3189a27ef6a0a7035b0db67"
+      },
+      "staging": true
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "filename": "pocketlinux-trisquel-kde-aarch64-v1.0.0.tar.gz",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-trisquel-kde-aarch64-v1.0.0.tar.gz",
+      "sha256": "8b282698700ca922be77fd57b124c5c39a36414c55862e00b7fcd2bd0e650c79",
+      "size_bytes": 838332359,
+      "arch": "aarch64",
+      "distro": "trisquel",
+      "desktop": "kde",
+      "notes": "Trisquel KDE (automated build, 902 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-12T18:20:39Z",
+      "encrypted": {
+        "filename": "pocketlinux-trisquel-kde-aarch64-v1.0.0.plbk",
+        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-trisquel-kde-aarch64-v1.0.0.plbk",
+        "sha256": "1c0e83b65b88a0cbb9a992b99d685bdf66ed4f7d9efc4ea5aaa58213b649fa2a",
+        "size_bytes": 838357984
+      },
+      "ci": {
+        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/49007213226",
+        "packages": 902,
+        "recipes_commit": "e28f74b2c9360f21e3189a27ef6a0a7035b0db67"
+      },
+      "staging": true
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
       "filename": "pocketlinux-devuan-cinnamon-aarch64-v1.0.0.tar.gz",
       "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-devuan-cinnamon-aarch64-v1.0.0.tar.gz",
       "sha256": "dcba1baed08314f7e4c2b47567620be93f416e3271715a10bed85e01db855070",
