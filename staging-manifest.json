@@ -10,6 +10,60 @@
       "id": "default",
       "version": "1.0.0",
       "tag": "v1.0.0",
+      "filename": "pocketlinux-devuan-i3-aarch64-v1.0.0.tar.gz",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-devuan-i3-aarch64-v1.0.0.tar.gz",
+      "sha256": "9a94de38688a3bba4f64237424c711d205df8dee568d62e06fc1ffc31857238c",
+      "size_bytes": 470159772,
+      "arch": "aarch64",
+      "distro": "devuan",
+      "desktop": "i3",
+      "notes": "Devuan I3 (automated build, 513 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-12T18:05:33Z",
+      "encrypted": {
+        "filename": "pocketlinux-devuan-i3-aarch64-v1.0.0.plbk",
+        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-devuan-i3-aarch64-v1.0.0.plbk",
+        "sha256": "f796e7dbcb2ee0e4b4f0804c104a6f7db8a51d31956e4c8332ddacdfe3a0cade",
+        "size_bytes": 470174165
+      },
+      "ci": {
+        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/49007235180",
+        "packages": 513,
+        "recipes_commit": "e28f74b2c9360f21e3189a27ef6a0a7035b0db67"
+      },
+      "staging": true
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "filename": "pocketlinux-trisquel-i3-aarch64-v1.0.0.tar.gz",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-trisquel-i3-aarch64-v1.0.0.tar.gz",
+      "sha256": "ba789cae55fdf0c380d9b516a9e984f79a8672ffc2dbcb4ca2ad0f4fc3a9db57",
+      "size_bytes": 500027510,
+      "arch": "aarch64",
+      "distro": "trisquel",
+      "desktop": "i3",
+      "notes": "Trisquel I3 (automated build, 473 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-12T18:12:54Z",
+      "encrypted": {
+        "filename": "pocketlinux-trisquel-i3-aarch64-v1.0.0.plbk",
+        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-trisquel-i3-aarch64-v1.0.0.plbk",
+        "sha256": "30de5f4f950a3563b72b1a99fb3da20834cd28620816773150fc05ec65e686ad",
+        "size_bytes": 500042799
+      },
+      "ci": {
+        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/49007235180",
+        "packages": 473,
+        "recipes_commit": "e28f74b2c9360f21e3189a27ef6a0a7035b0db67"
+      },
+      "staging": true
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
       "filename": "pocketlinux-devuan-xfce-aarch64-v1.0.0.tar.gz",
       "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-devuan-xfce-aarch64-v1.0.0.tar.gz",
       "sha256": "b78d0ca1e1db950ac996c6290e8314d0fe5c2b36038ded026b50f13c5811e2ad",
