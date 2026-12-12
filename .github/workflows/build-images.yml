@@ -60,7 +60,10 @@ jobs:
           manifest = json.load(open("manifest.json"))
           desktop = os.environ["DESKTOP"]
           known = ["ubuntu", "debian", "kali", "alpine", "archlinux", "artix", "fedora", "void", "opensuse", "devuan", "trisquel"]
-          distros = known if os.environ["DISTROS"].strip() == "all" else [d.strip() for d in os.environ["DISTROS"].split(",") if d.strip()]
+          # "all" leaves out distros whose base rootfs is not pinned in bases.json yet
+          # (Devuan, Trisquel: build-bases.yml first); name them explicitly to build them.
+          all_ready = ["ubuntu", "debian", "kali", "alpine", "archlinux", "artix", "fedora", "void", "opensuse"]
+          distros = all_ready if os.environ["DISTROS"].strip() == "all" else [d.strip() for d in os.environ["DISTROS"].split(",") if d.strip()]
           bad = [d for d in distros if d not in known]
           if bad:
               sys.exit(f"unknown distros: {bad}")
