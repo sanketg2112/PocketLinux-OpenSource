@@ -17,7 +17,7 @@ on:
         options: [xfce, mate, lxqt, kde, cinnamon, icewm, i3, openbox, lxde, phosh]
         default: mate
       distros:
-        description: Comma-separated distros (ubuntu,debian,kali,alpine,archlinux,artix,fedora,void,opensuse)
+        description: Comma-separated distros (ubuntu,debian,kali,alpine,archlinux,artix,fedora,void,opensuse,devuan,trisquel)
         type: string
         default: ubuntu
       version:
@@ -59,7 +59,7 @@ jobs:
           import json, os, re, sys
           manifest = json.load(open("manifest.json"))
           desktop = os.environ["DESKTOP"]
-          known = ["ubuntu", "debian", "kali", "alpine", "archlinux", "artix", "fedora", "void", "opensuse"]
+          known = ["ubuntu", "debian", "kali", "alpine", "archlinux", "artix", "fedora", "void", "opensuse", "devuan", "trisquel"]
           distros = known if os.environ["DISTROS"].strip() == "all" else [d.strip() for d in os.environ["DISTROS"].split(",") if d.strip()]
           bad = [d for d in distros if d not in known]
           if bad:

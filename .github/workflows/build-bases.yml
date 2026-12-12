@@ -1,0 +1,130 @@
+name: Build base rootfs
+
+# Builds plain base rootfs tarballs for distros that publish no arm64 tarball
+# (Devuan, Trisquel) with imagebuilder/base/build_base.sh (mmdebstrap), and
+# uploads them to the "bases" release. The app's Terminal only install downloads
+# them (Bootstrap.ROOTFS_URLS, pinned by sha256 in RootfsChecksums.kt) and
+# build-images.yml starts desktop images from them (imagebuilder/bases.json).
+# Assets are never replaced: each build has a date stamp in its name.
+
+on:
+  workflow_dispatch:
+    inputs:
+      distros:
+        description: Comma-separated distros (devuan,trisquel)
+        type: string
+        default: devuan,trisquel
+      recipes_ref:
+        description: LinuxMobile branch, tag or commit with imagebuilder/
+        type: string
+        default: main
+      publish:
+        description: Upload the tarballs to the "bases" release
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-bases
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      stamp: ${{ steps.plan.outputs.stamp }}
+    steps:
+      - id: plan
+        env:
+          DISTROS: ${{ inputs.distros }}
+        run: |
+          python3 - << 'EOF' >> "$GITHUB_OUTPUT"
+          import json, os, sys, time
+          known = ["devuan", "trisquel"]
+          distros = [d.strip() for d in os.environ["DISTROS"].split(",") if d.strip()]
+          bad = [d for d in distros if d not in known]
+          if bad or not distros:
+              sys.exit(f"unknown or no distros: {bad}")
+          print("matrix=" + json.dumps([{"distro": d} for d in distros]))
+          print("stamp=" + time.strftime("%Y%m%d", time.gmtime()))
+          EOF
+
+  build:
+    needs: plan
+    name: base ${{ matrix.distro }}
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    env:
+      OUT: ${{ github.workspace }}/out
+    steps:
+      - name: Checkout recipes (private)
+        env:
+          RECIPES_DEPLOY_KEY: ${{ secrets.RECIPES_DEPLOY_KEY }}
+          RECIPES_REF: ${{ inputs.recipes_ref }}
+        run: |
+          key="$RUNNER_TEMP/recipes_key"
+          printf '%s\n' "$RECIPES_DEPLOY_KEY" > "$key"
+          chmod 600 "$key"
+          export GIT_SSH_COMMAND="ssh -i $key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"
+          git init -q recipes
+          git -C recipes remote add origin git@github.com:sanketg2112/LinuxMobile.git
+          git -C recipes sparse-checkout set --no-cone /imagebuilder/
+          git -C recipes fetch -q --depth 1 --filter=blob:none origin "$RECIPES_REF"
+          git -C recipes checkout -q FETCH_HEAD
+          rm -f "$key"
+          echo "RECIPES_COMMIT=$(git -C recipes rev-parse HEAD)" >> "$GITHUB_ENV"
+
+      - name: Host tools
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends mmdebstrap xz-utils
+
+      - name: Build base
+        run: |
+          sudo -E env "PATH=$PATH" recipes/imagebuilder/base/build_base.sh \
+            --distro "${{ matrix.distro }}" --stamp "${{ needs.plan.outputs.stamp }}" \
+            --out "$OUT" --work "$GITHUB_WORKSPACE/work"
+          sudo rm -rf "$GITHUB_WORKSPACE/work"
+          sudo chown -R "$(id -u):$(id -g)" "$OUT"
+          ls -la "$OUT"
+
+      - name: Upload to release "bases"
+        if: inputs.publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view bases -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create bases -R "$GITHUB_REPOSITORY" --title "Base rootfs" --latest=false \
+              --notes "Plain base rootfs tarballs (mmdebstrap minbase) for distros without an official arm64 tarball. Built by build-bases.yml from imagebuilder/base/." \
+              || gh release view bases -R "$GITHUB_REPOSITORY" >/dev/null
+          fi
+          # No --clobber: the app pins each tarball by sha256, so a name never changes bytes.
+          gh release upload bases "$OUT"/*.tar.xz "$OUT"/*.json -R "$GITHUB_REPOSITORY"
+
+      - name: Summary
+        if: always()
+        run: |
+          for j in "$OUT"/*.json; do
+            [ -f "$j" ] || continue
+            python3 -I - "$j" >> "$GITHUB_STEP_SUMMARY" << 'EOF'
+          import json, sys
+          d = json.load(open(sys.argv[1]))
+          print("| %s | `%s` | %d MB | %d pkgs | `%s` |" % (d["distro"], d["filename"], d["size_bytes"] >> 20, d["packages"], d["sha256"]))
+          EOF
+          done
+
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: base-${{ matrix.distro }}
+          if-no-files-found: ignore
+          retention-days: 30
+          path: out/
