@@ -10,6 +10,60 @@
       "id": "default",
       "version": "1.0.0",
       "tag": "v1.0.0",
+      "filename": "pocketlinux-devuan-mate-aarch64-v1.0.0.tar.gz",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-devuan-mate-aarch64-v1.0.0.tar.gz",
+      "sha256": "d098b7d8346f18dbee2b11d7c330151080fbad601158640b0f4c79f19eab7ff7",
+      "size_bytes": 715595138,
+      "arch": "aarch64",
+      "distro": "devuan",
+      "desktop": "mate",
+      "notes": "Devuan MATE (automated build, 741 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-12T18:07:40Z",
+      "encrypted": {
+        "filename": "pocketlinux-devuan-mate-aarch64-v1.0.0.plbk",
+        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-devuan-mate-aarch64-v1.0.0.plbk",
+        "sha256": "bc9c9690fdfa1c995024541f094a85eb73d563bd0687ceca1ccab158a395c7fb",
+        "size_bytes": 715617019
+      },
+      "ci": {
+        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/49007198513",
+        "packages": 741,
+        "recipes_commit": "e28f74b2c9360f21e3189a27ef6a0a7035b0db67"
+      },
+      "staging": true
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "filename": "pocketlinux-trisquel-mate-aarch64-v1.0.0.tar.gz",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-trisquel-mate-aarch64-v1.0.0.tar.gz",
+      "sha256": "cdbc1889c44b5b159688a48f66088833d2285c8272b7c3ab7f7a25bbd95eb91b",
+      "size_bytes": 705500330,
+      "arch": "aarch64",
+      "distro": "trisquel",
+      "desktop": "mate",
+      "notes": "Trisquel MATE (automated build, 670 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-12T18:16:44Z",
+      "encrypted": {
+        "filename": "pocketlinux-trisquel-mate-aarch64-v1.0.0.plbk",
+        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-trisquel-mate-aarch64-v1.0.0.plbk",
+        "sha256": "125bbf5dbcdba1b9356c5fd03bd05f3d73b86fde6a161d8138b5cc90ea294e4a",
+        "size_bytes": 705521891
+      },
+      "ci": {
+        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/49007198513",
+        "packages": 670,
+        "recipes_commit": "e28f74b2c9360f21e3189a27ef6a0a7035b0db67"
+      },
+      "staging": true
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
       "filename": "pocketlinux-devuan-icewm-aarch64-v1.0.0.tar.gz",
       "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-devuan-icewm-aarch64-v1.0.0.tar.gz",
       "sha256": "bab3e64455081ca750e31e25595837b2d7c8235963a80659e87ed5da6a19b562",
