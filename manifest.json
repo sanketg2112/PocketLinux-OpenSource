@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T01:58:52Z",
+  "updated_at": "2026-12-13T01:59:02Z",
   "latest": "v1.0.0",
   "repo": "sanketg2112/PocketLinux-OpenSource",
   "manifest_url": "https://raw.githubusercontent.com/sanketg2112/PocketLinux-OpenSource/main/manifest.json",
@@ -140,6 +140,36 @@
       "notes": "Minor adjustments to theme and stuff",
       "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.1",
       "created_at": "2026-07-12T16:53:18Z"
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "filename": "pocketlinux-trisquel-kde-aarch64-v1.0.0.plbk",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-trisquel-kde-aarch64-v1.0.0.plbk",
+      "sha256": "1c0e83b65b88a0cbb9a992b99d685bdf66ed4f7d9efc4ea5aaa58213b649fa2a",
+      "size_bytes": 838357984,
+      "arch": "aarch64",
+      "distro": "trisquel",
+      "desktop": "kde",
+      "notes": "Trisquel KDE (automated build, 902 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-13T01:59:02Z"
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "filename": "pocketlinux-devuan-kde-aarch64-v1.0.0.plbk",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-devuan-kde-aarch64-v1.0.0.plbk",
+      "sha256": "9762dd02d9a84669c5dbcc67ec10d892480e7fa78ab705a93ca1ccb6724bfe59",
+      "size_bytes": 755211868,
+      "arch": "aarch64",
+      "distro": "devuan",
+      "desktop": "kde",
+      "notes": "Devuan KDE (automated build, 1027 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-13T01:59:01Z"
     },
     {
       "id": "default",
