@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T12:26:56Z",
+  "updated_at": "2026-12-13T01:58:30Z",
   "latest": "v1.0.0",
   "repo": "sanketg2112/PocketLinux-OpenSource",
   "manifest_url": "https://raw.githubusercontent.com/sanketg2112/PocketLinux-OpenSource/main/manifest.json",
@@ -140,6 +140,36 @@
       "notes": "Minor adjustments to theme and stuff",
       "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.1",
       "created_at": "2026-07-12T16:53:18Z"
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "filename": "pocketlinux-trisquel-xfce-aarch64-v1.0.0.plbk",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-trisquel-xfce-aarch64-v1.0.0.plbk",
+      "sha256": "a1134c41b83f3b2df8be5d6c36882e4e545adaa3fabde9c5b061f2cd01a2a6a4",
+      "size_bytes": 467782011,
+      "arch": "aarch64",
+      "distro": "trisquel",
+      "desktop": "xfce",
+      "notes": "Trisquel XFCE (automated build, 477 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-13T01:58:30Z"
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "filename": "pocketlinux-devuan-xfce-aarch64-v1.0.0.plbk",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-devuan-xfce-aarch64-v1.0.0.plbk",
+      "sha256": "58f507d583ed51e47a4587dd3e583184f79773569a658f459639b9ba3b2ba4c8",
+      "size_bytes": 544411642,
+      "arch": "aarch64",
+      "distro": "devuan",
+      "desktop": "xfce",
+      "notes": "Devuan XFCE (automated build, 519 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-13T01:58:30Z"
     },
     {
       "id": "default",
