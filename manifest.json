@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T01:59:21Z",
+  "updated_at": "2026-12-13T01:59:30Z",
   "latest": "v1.0.0",
   "repo": "sanketg2112/PocketLinux-OpenSource",
   "manifest_url": "https://raw.githubusercontent.com/sanketg2112/PocketLinux-OpenSource/main/manifest.json",
@@ -140,6 +140,36 @@
       "notes": "Minor adjustments to theme and stuff",
       "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.1",
       "created_at": "2026-07-12T16:53:18Z"
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "filename": "pocketlinux-trisquel-i3-aarch64-v1.0.0.plbk",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-trisquel-i3-aarch64-v1.0.0.plbk",
+      "sha256": "30de5f4f950a3563b72b1a99fb3da20834cd28620816773150fc05ec65e686ad",
+      "size_bytes": 500042799,
+      "arch": "aarch64",
+      "distro": "trisquel",
+      "desktop": "i3",
+      "notes": "Trisquel I3 (automated build, 473 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-13T01:59:30Z"
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "filename": "pocketlinux-devuan-i3-aarch64-v1.0.0.plbk",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-devuan-i3-aarch64-v1.0.0.plbk",
+      "sha256": "f796e7dbcb2ee0e4b4f0804c104a6f7db8a51d31956e4c8332ddacdfe3a0cade",
+      "size_bytes": 470174165,
+      "arch": "aarch64",
+      "distro": "devuan",
+      "desktop": "i3",
+      "notes": "Devuan I3 (automated build, 513 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-13T01:59:30Z"
     },
     {
       "id": "default",
