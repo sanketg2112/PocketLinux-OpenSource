@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-10-07T18:00:00Z",
+  "updated_at": "2026-12-19T19:52:59Z",
   "repo": "sanketg2112/PocketLinux-OpenSource",
   "manifest_url": "https://raw.githubusercontent.com/sanketg2112/PocketLinux-OpenSource/main/software_manifest.json",
   "hidden_apps": [],
@@ -95,7 +95,9 @@
         ],
         "apk": [
           "chromium"
-        ]
+        ],
+        "trisquel": [],
+        "artix": []
       },
       "updated_at": "2026-09-21T21:40:00Z"
     },
@@ -208,7 +210,12 @@
         "zypper": [
           "code",
           "code-oss"
-        ]
+        ],
+        "archlinux": [],
+        "artix": [],
+        "void": [],
+        "fedora": [],
+        "opensuse": []
       },
       "updated_at": "2026-09-21T21:40:00Z"
     },
@@ -564,7 +571,9 @@
         ],
         "zypper": [
           "gnumeric"
-        ]
+        ],
+        "artix": [],
+        "opensuse": []
       },
       "icon_url": "https://raw.githubusercontent.com/sanketg2112/PocketLinux-OpenSource/main/icons/gnumeric.png",
       "updated_at": "2026-10-07T18:00:00Z",
@@ -599,7 +608,10 @@
         ],
         "zypper": [
           "abiword"
-        ]
+        ],
+        "kali": [],
+        "artix": [],
+        "opensuse": []
       },
       "icon_url": "https://raw.githubusercontent.com/sanketg2112/PocketLinux-OpenSource/main/icons/abiword.png",
       "updated_at": "2026-10-07T18:00:00Z",
@@ -669,7 +681,9 @@
         ],
         "zypper": [
           "blender"
-        ]
+        ],
+        "archlinux": [],
+        "artix": []
       },
       "icon_url": "https://raw.githubusercontent.com/sanketg2112/PocketLinux-OpenSource/main/icons/blender.png",
       "updated_at": "2026-10-04T15:15:22Z",
@@ -739,7 +753,9 @@
         ],
         "zypper": [
           "darktable"
-        ]
+        ],
+        "alpine": [],
+        "opensuse": []
       },
       "icon_url": "https://raw.githubusercontent.com/sanketg2112/PocketLinux-OpenSource/main/icons/darktable.png",
       "updated_at": "2026-10-04T15:15:22Z",
@@ -845,6 +861,9 @@
         ],
         "zypper": [
           "ffmpeg"
+        ],
+        "fedora": [
+          "ffmpeg-free"
         ]
       },
       "icon_url": "https://raw.githubusercontent.com/sanketg2112/PocketLinux-OpenSource/main/icons/ffmpeg.png",
