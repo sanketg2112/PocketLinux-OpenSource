@@ -10,6 +10,33 @@
       "id": "default",
       "version": "1.0.0",
       "tag": "v1.0.0",
+      "filename": "pocketlinux-parrot-cinnamon-aarch64-v1.0.0.tar.gz",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-cinnamon-aarch64-v1.0.0.tar.gz",
+      "sha256": "cf3bde241a43ddc318f12bea6c8b575b1cbe9459f3a871973b9e724809246ebd",
+      "size_bytes": 755571430,
+      "arch": "aarch64",
+      "distro": "parrot",
+      "desktop": "cinnamon",
+      "notes": "Parrot CINNAMON (automated build, 764 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-22T18:47:22Z",
+      "encrypted": {
+        "filename": "pocketlinux-parrot-cinnamon-aarch64-v1.0.0.plbk",
+        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-cinnamon-aarch64-v1.0.0.plbk",
+        "sha256": "3c248557b1fe0d02cc30fd66b88387e8ed34bcf8e045d5e7e9082d4b83066f72",
+        "size_bytes": 755594527
+      },
+      "ci": {
+        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/51136149597",
+        "packages": 764,
+        "recipes_commit": "404a6955dc71039f12e4295a38c5d481d569ef54"
+      },
+      "staging": true
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
       "filename": "pocketlinux-parrot-kde-aarch64-v1.0.0.tar.gz",
       "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-kde-aarch64-v1.0.0.tar.gz",
       "sha256": "c1da8c72794581d75ed249e8816c7b7f7a062df029734d6764cfb043e0942301",
