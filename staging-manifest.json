@@ -10,6 +10,33 @@
       "id": "default",
       "version": "1.0.0",
       "tag": "v1.0.0",
+      "filename": "pocketlinux-parrot-openbox-aarch64-v1.0.0.tar.gz",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-openbox-aarch64-v1.0.0.tar.gz",
+      "sha256": "07685291030332d09155d590a4eccd3016e8a39c1c9c3c31c5c86b921f3ae32f",
+      "size_bytes": 532479008,
+      "arch": "aarch64",
+      "distro": "parrot",
+      "desktop": "openbox",
+      "notes": "Parrot OPENBOX (automated build, 495 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-22T18:34:56Z",
+      "encrypted": {
+        "filename": "pocketlinux-parrot-openbox-aarch64-v1.0.0.plbk",
+        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-openbox-aarch64-v1.0.0.plbk",
+        "sha256": "c872ce18fe5c9a2cdffaa59b8ebc8dfc1c6da7c20bf3a510351f09d36b5fb5b3",
+        "size_bytes": 532495289
+      },
+      "ci": {
+        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/51136172074",
+        "packages": 495,
+        "recipes_commit": "404a6955dc71039f12e4295a38c5d481d569ef54"
+      },
+      "staging": true
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
       "filename": "pocketlinux-parrot-icewm-aarch64-v1.0.0.tar.gz",
       "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-icewm-aarch64-v1.0.0.tar.gz",
       "sha256": "6cfb23fe5cbec74b003d83ca7b660a57299652ac758463545cf24b002cb0e94f",
