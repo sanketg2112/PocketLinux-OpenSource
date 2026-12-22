@@ -10,6 +10,33 @@
       "id": "default",
       "version": "1.0.0",
       "tag": "v1.0.0",
+      "filename": "pocketlinux-parrot-lxqt-aarch64-v1.0.0.tar.gz",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-lxqt-aarch64-v1.0.0.tar.gz",
+      "sha256": "f8161a172224fc7bd924ddaf55e3ba2dd5e228877700013f0a2d837c4caf798d",
+      "size_bytes": 545637019,
+      "arch": "aarch64",
+      "distro": "parrot",
+      "desktop": "lxqt",
+      "notes": "Parrot LXQT (automated build, 567 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-22T18:34:15Z",
+      "encrypted": {
+        "filename": "pocketlinux-parrot-lxqt-aarch64-v1.0.0.plbk",
+        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-lxqt-aarch64-v1.0.0.plbk",
+        "sha256": "1ccecc337df2cf4cc0435c357e49bafee7cae9899803448b1d64778840639089",
+        "size_bytes": 545653716
+      },
+      "ci": {
+        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/51136136199",
+        "packages": 567,
+        "recipes_commit": "404a6955dc71039f12e4295a38c5d481d569ef54"
+      },
+      "staging": true
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
       "filename": "pocketlinux-parrot-xfce-aarch64-v1.0.0.tar.gz",
       "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-xfce-aarch64-v1.0.0.tar.gz",
       "sha256": "1bcec660a69db8691c7caf286d77d281e13044e17ea37d10ee92de2e1ac230e3",
