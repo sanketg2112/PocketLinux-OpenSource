@@ -10,6 +10,33 @@
       "id": "default",
       "version": "1.0.0",
       "tag": "v1.0.0",
+      "filename": "pocketlinux-parrot-lxde-aarch64-v1.0.0.tar.gz",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-lxde-aarch64-v1.0.0.tar.gz",
+      "sha256": "b03fa7e2b8627d76ed6850458e6eefb0d391fe59393117927d0b87daa42eb616",
+      "size_bytes": 535517402,
+      "arch": "aarch64",
+      "distro": "parrot",
+      "desktop": "lxde",
+      "notes": "Parrot LXDE (automated build, 524 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-22T18:57:51Z",
+      "encrypted": {
+        "filename": "pocketlinux-parrot-lxde-aarch64-v1.0.0.plbk",
+        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-lxde-aarch64-v1.0.0.plbk",
+        "sha256": "655dd3a7e7e20b8169f5dbae862a27e3e621a1240b1d8a996c085ed96798f558",
+        "size_bytes": 535533779
+      },
+      "ci": {
+        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/51139758911",
+        "packages": 524,
+        "recipes_commit": "a99b4098062cc7dcf3c13b332e9962de90f96535"
+      },
+      "staging": true
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
       "filename": "pocketlinux-parrot-cinnamon-aarch64-v1.0.0.tar.gz",
       "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-cinnamon-aarch64-v1.0.0.tar.gz",
       "sha256": "cf3bde241a43ddc318f12bea6c8b575b1cbe9459f3a871973b9e724809246ebd",
