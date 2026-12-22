@@ -10,6 +10,33 @@
       "id": "default",
       "version": "1.0.0",
       "tag": "v1.0.0",
+      "filename": "pocketlinux-parrot-i3-aarch64-v1.0.0.tar.gz",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-i3-aarch64-v1.0.0.tar.gz",
+      "sha256": "d0dc70e379e48b00de3790235c4005a0ccd0d25983b8842589d4c9685d61e040",
+      "size_bytes": 532937255,
+      "arch": "aarch64",
+      "distro": "parrot",
+      "desktop": "i3",
+      "notes": "Parrot I3 (automated build, 508 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-22T18:35:33Z",
+      "encrypted": {
+        "filename": "pocketlinux-parrot-i3-aarch64-v1.0.0.plbk",
+        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-i3-aarch64-v1.0.0.plbk",
+        "sha256": "4115fd08f96a21172585dc801a15b7c7b08304655595830e50cdeab7ee89d045",
+        "size_bytes": 532953568
+      },
+      "ci": {
+        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/51136163729",
+        "packages": 508,
+        "recipes_commit": "404a6955dc71039f12e4295a38c5d481d569ef54"
+      },
+      "staging": true
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
       "filename": "pocketlinux-parrot-openbox-aarch64-v1.0.0.tar.gz",
       "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-openbox-aarch64-v1.0.0.tar.gz",
       "sha256": "07685291030332d09155d590a4eccd3016e8a39c1c9c3c31c5c86b921f3ae32f",
