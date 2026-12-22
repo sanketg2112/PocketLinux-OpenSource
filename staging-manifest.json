@@ -10,6 +10,33 @@
       "id": "default",
       "version": "1.0.0",
       "tag": "v1.0.0",
+      "filename": "pocketlinux-parrot-icewm-aarch64-v1.0.0.tar.gz",
+      "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-icewm-aarch64-v1.0.0.tar.gz",
+      "sha256": "6cfb23fe5cbec74b003d83ca7b660a57299652ac758463545cf24b002cb0e94f",
+      "size_bytes": 532906270,
+      "arch": "aarch64",
+      "distro": "parrot",
+      "desktop": "icewm",
+      "notes": "Parrot ICEWM (automated build, 488 packages)",
+      "html_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/tag/v1.0.0",
+      "created_at": "2026-12-22T18:34:49Z",
+      "encrypted": {
+        "filename": "pocketlinux-parrot-icewm-aarch64-v1.0.0.plbk",
+        "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-icewm-aarch64-v1.0.0.plbk",
+        "sha256": "062fc7d6378b97b8a37e5bdd193de2567168f20ffb3ca7f7afc4573976c4a8ed",
+        "size_bytes": 532922583
+      },
+      "ci": {
+        "run_url": "https://github.com/sanketg2112/PocketLinux-OpenSource/actions/runs/51136155907",
+        "packages": 488,
+        "recipes_commit": "404a6955dc71039f12e4295a38c5d481d569ef54"
+      },
+      "staging": true
+    },
+    {
+      "id": "default",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
       "filename": "pocketlinux-parrot-lxqt-aarch64-v1.0.0.tar.gz",
       "url": "https://github.com/sanketg2112/PocketLinux-OpenSource/releases/download/v1.0.0/pocketlinux-parrot-lxqt-aarch64-v1.0.0.tar.gz",
       "sha256": "f8161a172224fc7bd924ddaf55e3ba2dd5e228877700013f0a2d837c4caf798d",
