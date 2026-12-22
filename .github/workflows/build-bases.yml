@@ -1,7 +1,7 @@
 name: Build base rootfs
 
 # Builds plain base rootfs tarballs for distros that publish no arm64 tarball
-# (Devuan, Trisquel) with imagebuilder/base/build_base.sh (mmdebstrap), and
+# (Devuan, Trisquel, Parrot) with imagebuilder/base/build_base.sh (mmdebstrap), and
 # uploads them to the "bases" release. The app's Terminal only install downloads
 # them (Bootstrap.ROOTFS_URLS, pinned by sha256 in RootfsChecksums.kt) and
 # build-images.yml starts desktop images from them (imagebuilder/bases.json).
@@ -11,9 +11,9 @@ on:
   workflow_dispatch:
     inputs:
       distros:
-        description: Comma-separated distros (devuan,trisquel)
+        description: Comma-separated distros (devuan,trisquel,parrot)
         type: string
-        default: devuan,trisquel
+        default: devuan,trisquel,parrot
       recipes_ref:
         description: LinuxMobile branch, tag or commit with imagebuilder/
         type: string
@@ -43,7 +43,7 @@ jobs:
         run: |
           python3 - << 'EOF' >> "$GITHUB_OUTPUT"
           import json, os, sys, time
-          known = ["devuan", "trisquel"]
+          known = ["devuan", "trisquel", "parrot"]
           distros = [d.strip() for d in os.environ["DISTROS"].split(",") if d.strip()]
           bad = [d for d in distros if d not in known]
           if bad or not distros:
